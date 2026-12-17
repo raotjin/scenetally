@@ -1,0 +1,15 @@
+{
+  "scene": 0,
+  "unique_triangles": 10,
+  "expanded_triangles": 60,
+  "exceeded": true,
+  "meshes": [
+    {
+      "mesh": 0,
+      "name": "Coral",
+      "instances": 6,
+      "stored": 10,
+      "expanded": 60
+    }
+  ]
+}
